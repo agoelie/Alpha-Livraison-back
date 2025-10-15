@@ -1,0 +1,655 @@
+2025-10-09 16:59:56:5956 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m🔄 Synchronizing database...[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m✅ Database synchronized successfully[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-09 16:59:57:5957 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-09 17:00:54:054 [32minfo[39m: [32m[39m
+[32mSIGTERM received. Starting graceful shutdown...[39m
+2025-10-09 17:07:48:748 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 17:07:48:748 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 17:07:48:748 [32minfo[39m: [32m🔄 Synchronizing database...[39m
+2025-10-09 17:07:50:750 [32minfo[39m: [32m✅ Database synchronized successfully[39m
+2025-10-09 17:07:50:750 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-09 17:07:50:750 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-09 17:07:50:750 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-09 17:07:50:750 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-09 17:07:50:750 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-09 17:08:18:818 [32minfo[39m: [32mNew user registered: john.doe@example.com[39m
+2025-10-09 17:08:41:841 [32minfo[39m: [32mUser logged in: john.doe@example.com[39m
+2025-10-09 17:09:02:92 [31merror[39m: [31mAuthentication error: Token invalide[39m
+2025-10-09 17:09:11:911 [31merror[39m: [31mError: Route non trouvée - /api/nonexistent[39m
+2025-10-09 17:09:27:927 [32minfo[39m: [32m[39m
+[32mSIGTERM received. Starting graceful shutdown...[39m
+2025-10-09 17:18:05:185 [32minfo[39m: [32m🌱 Starting database seeding...[39m
+2025-10-09 17:18:08:188 [32minfo[39m: [32m✅ Database synchronized[39m
+2025-10-09 17:18:09:189 [32minfo[39m: [32m✅ Admin user created[39m
+2025-10-09 17:18:09:189 [32minfo[39m: [32m✅ 5 restaurants created[39m
+2025-10-09 17:18:10:1810 [32minfo[39m: [32m✅ 12 menu items created[39m
+2025-10-09 17:18:29:1829 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 17:18:29:1829 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 17:18:29:1829 [32minfo[39m: [32m🔄 Synchronizing database...[39m
+2025-10-09 17:19:17:1917 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 17:19:17:1917 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 17:19:17:1917 [32minfo[39m: [32m🔄 Synchronizing database...[39m
+2025-10-09 17:35:07:357 [32minfo[39m: [32m🌱 Starting database seeding...[39m
+2025-10-09 17:35:10:3510 [32minfo[39m: [32m✅ Database synchronized[39m
+2025-10-09 17:35:10:3510 [32minfo[39m: [32m✅ Admin user created[39m
+2025-10-09 17:35:10:3510 [32minfo[39m: [32m✅ 5 restaurants created[39m
+2025-10-09 17:35:12:3512 [32minfo[39m: [32m✅ 12 menu items created[39m
+2025-10-09 17:35:13:3513 [32minfo[39m: [32m✅ 3 users created (2 customers, 1 delivery person)[39m
+2025-10-09 17:35:14:3514 [32minfo[39m: [32m✅ 3 orders created[39m
+2025-10-09 18:19:20:1920 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-09 18:19:20:1920 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-09 18:43:39:4339 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-09 18:43:39:4339 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-09 18:43:50:4350 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-09 18:43:50:4350 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 18:43:50:4350 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 18:45:23:4523 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-09 18:46:12:4612 [32minfo[39m: [32mUser logged in: marie.koffi@example.com[39m
+2025-10-09 18:46:49:4649 [32minfo[39m: [32mItem added to cart: Sashimi Mix (12 pcs) x1 for user f82ada06-867b-45e4-aeb7-48b96899c4fc[39m
+2025-10-09 18:47:03:473 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-09 18:47:03:473 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-09 18:47:07:477 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-09 18:47:07:477 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-09 22:46:47:4647 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 22:46:47:4647 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-09 22:46:47:4647 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 05:43:32:4332 [31merror[39m: [31mReorder error: Commande précédente non trouvée[39m
+2025-10-10 05:43:32:4332 [31merror[39m: [31mError: Commande précédente non trouvée[39m
+2025-10-10 10:08:53:853 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 16:37:46:3746 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 16:37:46:3746 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 16:39:10:3910 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 16:39:10:3910 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 16:39:10:3910 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 16:39:31:3931 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 16:39:31:3931 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 16:39:31:3931 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 16:54:59:5459 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 16:54:59:5459 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 16:55:03:553 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 16:55:03:553 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:06:566 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:06:566 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:08:568 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:08:568 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:09:569 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:09:569 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:15:5615 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 16:56:15:5615 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:00:54:054 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 17:00:54:054 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:06:16 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:06:16 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:11:111 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:11:111 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:15:115 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:15:115 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:21:121 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 17:01:21:121 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:06:51:651 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-10 17:06:51:651 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-10 17:09:27:927 [32minfo[39m: [32mUser logged in: marie.koffi@example.com[39m
+2025-10-10 17:12:38:1238 [32minfo[39m: [32mNew user registered: nono@gmail.com[39m
+2025-10-10 17:12:59:1259 [32minfo[39m: [32mUser logged in: nono@gmail.com[39m
+2025-10-10 17:15:44:1544 [32minfo[39m: [32mUser logged out: nono@gmail.com[39m
+2025-10-10 17:24:26:2426 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 17:35:49:3549 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 17:37:55:3755 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:37:55:3755 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:37:55:3755 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:40:22:4022 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 17:40:22:4022 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 17:42:03:423 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 17:42:24:4224 [31merror[39m: [31mError: Route non trouvée - /api/admin/orders/dashboard[39m
+2025-10-10 17:42:24:4224 [31merror[39m: [31mError: Route non trouvée - /api/admin/orders/dashboard[39m
+2025-10-10 17:44:11:4411 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:44:11:4411 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 17:44:11:4411 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 17:44:12:4412 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:44:12:4412 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:44:12:4412 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:44:20:4420 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:44:20:4420 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 17:44:20:4420 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:44:20:4420 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:44:28:4428 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:44:28:4428 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:45:10:4510 [31merror[39m: [31mAuthentication error: Token invalide[39m
+2025-10-10 17:46:47:4647 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:46:47:4647 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 17:46:47:4647 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:46:47:4647 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:47:10:4710 [32minfo[39m: [32mRestaurant deleted (soft): Mama Africa[39m
+2025-10-10 17:47:42:4742 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:47:42:4742 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:47:48:4748 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 17:48:15:4815 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 17:48:15:4815 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:48:15:4815 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:48:26:4826 [32minfo[39m: [32mRestaurant deleted (soft): Healthy Bowl[39m
+2025-10-10 17:48:30:4830 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 17:49:41:4941 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 17:49:42:4942 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:49:42:4942 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:50:04:504 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:50:04:504 [31merror[39m: [31mError: SQLITE_ERROR: no such column: totalAmount[39m
+2025-10-10 17:51:29:5129 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:51:29:5129 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 17:51:29:5129 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:51:29:5129 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:52:06:526 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:52:06:526 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:52:06:526 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 17:52:06:526 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 19:39:26:3926 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 19:39:26:3926 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 19:39:26:3926 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 19:39:26:3926 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 19:40:01:401 [32minfo[39m: [32m[39m
+[32mSIGTERM received. Starting graceful shutdown...[39m
+2025-10-10 19:41:56:4156 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 19:41:56:4156 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 19:50:44:5044 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 19:50:44:5044 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 19:50:55:5055 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 19:50:57:5057 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 19:50:58:5058 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 19:50:58:5058 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 19:51:23:5123 [31merror[39m: [31mError: Route non trouvée - /api/admin/users[39m
+2025-10-10 19:51:23:5123 [31merror[39m: [31mError: Route non trouvée - /api/admin/users[39m
+2025-10-10 19:51:46:5146 [31merror[39m: [31mError: Route non trouvée - /api/admin/users[39m
+2025-10-10 19:51:46:5146 [31merror[39m: [31mError: Route non trouvée - /api/admin/users[39m
+2025-10-10 19:51:58:5158 [31merror[39m: [31mError: Route non trouvée - /api/admin/users[39m
+2025-10-10 19:51:58:5158 [31merror[39m: [31mError: Route non trouvée - /api/admin/users[39m
+2025-10-10 19:54:08:548 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 19:54:08:548 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 19:54:20:5420 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 19:54:20:5420 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 19:59:00:590 [31merror[39m: [31mAuthentication error: Token invalide[39m
+2025-10-10 20:02:57:257 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:02:57:257 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:07:29:729 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:07:29:729 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:09:06:96 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:09:06:96 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:09:15:915 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:09:15:915 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:14:53:1453 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:14:53:1453 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:24:13:2413 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:24:13:2413 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:24:13:2413 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:24:14:2414 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:24:14:2414 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:24:14:2414 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:24:14:2414 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:24:14:2414 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:24:14:2414 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:24:31:2431 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:24:31:2431 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:24:41:2441 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:24:41:2441 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:25:06:256 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:25:06:256 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:25:06:256 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:25:06:256 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:25:06:256 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:25:06:256 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:25:07:257 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:25:07:257 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:25:07:257 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:25:25:2525 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:25:25:2525 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:25:44:2544 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:25:44:2544 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:26:01:261 [32minfo[39m: [32m🌱 Starting database seeding...[39m
+2025-10-10 20:26:06:266 [32minfo[39m: [32m✅ Database synchronized[39m
+2025-10-10 20:26:06:266 [32minfo[39m: [32m✅ Admin user created[39m
+2025-10-10 20:26:06:266 [32minfo[39m: [32m✅ 5 restaurants created[39m
+2025-10-10 20:26:08:268 [32minfo[39m: [32m✅ 12 menu items created[39m
+2025-10-10 20:26:09:269 [32minfo[39m: [32m✅ 4 users created (2 customers, 2 delivery persons)[39m
+2025-10-10 20:26:12:2612 [32minfo[39m: [32m✅ 5 orders created (including delivery test orders)[39m
+2025-10-10 20:26:49:2649 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 20:26:49:2649 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:26:49:2649 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:30:57:3057 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:30:57:3057 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:31:39:3139 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:31:39:3139 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:31:47:3147 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:31:47:3147 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:32:15:3215 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:32:15:3215 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:32:18:3218 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 20:32:30:3230 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 20:32:31:3231 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:32:31:3231 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:32:35:3235 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:32:35:3235 [31merror[39m: [31mError: sequelize is not defined[39m
+2025-10-10 20:34:00:340 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:34:00:340 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:37:40:3740 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 20:37:40:3740 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 20:52:02:522 [31merror[39m: [31mError: Route non trouvée - /api/admin/orders/ecca68b5-37e5-487f-953f-57fc4f3435e5/assign[39m
+2025-10-10 20:52:04:524 [31merror[39m: [31mError: Route non trouvée - /api/admin/orders/ecca68b5-37e5-487f-953f-57fc4f3435e5/assign[39m
+2025-10-10 21:09:16:916 [32minfo[39m: [32mNew restaurant created: jh[39m
+2025-10-10 21:24:32:2432 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 21:25:05:255 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 21:54:48:5448 [32minfo[39m: [32mNew restaurant created: yfj[39m
+2025-10-10 22:02:21:221 [32minfo[39m: [32mNew restaurant created: toto[39m
+2025-10-10 22:49:57:4957 [31merror[39m: [31mError: Route non trouvée - /api/admin/orders/ecca68b5-37e5-487f-953f-57fc4f3435e5/assign[39m
+2025-10-10 23:22:44:2244 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-10 23:23:44:2344 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 23:23:44:2344 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 23:23:44:2344 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 23:24:40:2440 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-10 23:24:40:2440 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-10 23:38:18:3818 [32minfo[39m: [32mNew user registered: toni@gmail.com[39m
+2025-10-10 23:38:44:3844 [32minfo[39m: [32mUser logged in: toni@gmail.com[39m
+2025-10-10 23:41:47:4147 [32minfo[39m: [32mUser logged in: toni@gmail.com[39m
+2025-10-10 23:55:19:5519 [32minfo[39m: [32mUser logged out: toni@gmail.com[39m
+2025-10-10 23:55:28:5528 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-10 23:57:51:5751 [32minfo[39m: [32mOrder status updated: CMD-2025-BF30E6 → cancelled[39m
+2025-10-11 00:09:03:93 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-11 00:09:09:99 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 00:09:09:99 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 00:09:17:917 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 00:09:17:917 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 00:09:29:929 [32minfo[39m: [32mUser logged in: toni@gmail.com[39m
+2025-10-11 00:20:21:2021 [32minfo[39m: [32mItem added to cart: Pasta Carbonara x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 00:22:59:2259 [32minfo[39m: [32mItem added to cart: Pizza Margherita x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 00:30:15:3015 [32minfo[39m: [32mItem added to cart: Pasta Carbonara x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 00:30:16:3016 [32minfo[39m: [32mItem added to cart: Pizza Margherita x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 00:30:18:3018 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-11 00:30:18:3018 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-11 00:37:48:3748 [32minfo[39m: [32mItem added to cart: Pasta Carbonara x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 00:38:03:383 [32minfo[39m: [32mItem added to cart: Pasta Carbonara x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 00:54:42:5442 [32minfo[39m: [32mItem added to cart: Pizza Margherita x1 for user 8339b44c-a11c-41bf-a307-18a56acc9d53[39m
+2025-10-11 11:57:06:576 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 11:57:06:576 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 11:57:09:579 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 11:57:09:579 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 11:58:07:587 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 11:58:07:587 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 11:58:10:5810 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 11:58:10:5810 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 12:00:02:02 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-11 12:00:02:02 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-11 12:00:06:06 [32minfo[39m: [32mUser logged in: toni@gmail.com[39m
+2025-10-13 17:26:25:2625 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-13 17:26:25:2625 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-13 17:30:03:303 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-13 17:30:03:303 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-13 17:30:10:3010 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-13 17:30:10:3010 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-13 17:31:05:315 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-13 17:41:23:4123 [32minfo[39m: [32mDelivery person assigned: Samuel to order CMD-2025-B4886C[39m
+2025-10-13 17:55:45:5545 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-13 23:15:25:1525 [32minfo[39m: [32mNew restaurant created: akassa[39m
+2025-10-13 23:26:45:2645 [32minfo[39m: [32mNew restaurant created: nono[39m
+2025-10-13 23:29:11:2911 [31merror[39m: [31mError: Route non trouvée - /api/admin/menu[39m
+2025-10-13 23:29:17:2917 [31merror[39m: [31mError: Route non trouvée - /api/admin/menu[39m
+2025-10-13 23:29:21:2921 [31merror[39m: [31mError: Route non trouvée - /api/admin/menu[39m
+2025-10-13 23:29:29:2929 [31merror[39m: [31mError: Route non trouvée - /api/admin/menu[39m
+2025-10-13 23:30:06:306 [31merror[39m: [31mError: Route non trouvée - /api/admin/menu[39m
+2025-10-13 23:30:20:3020 [31merror[39m: [31mError: Route non trouvée - /api/admin/menu[39m
+2025-10-14 00:04:07:47 [32minfo[39m: [32mItem added to cart: California Roll (8 pcs) x1 for user d9289174-9ad3-4113-b40a-0400d3cc3fe4[39m
+2025-10-14 00:04:12:412 [32minfo[39m: [32mItem added to cart: Sashimi Mix (12 pcs) x1 for user d9289174-9ad3-4113-b40a-0400d3cc3fe4[39m
+2025-10-14 00:04:15:415 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:15:415 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:19:419 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:19:419 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:23:423 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:23:423 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:27:427 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:27:427 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:31:431 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:31:431 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:34:434 [31merror[39m: [31mAdd to cart error: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 00:04:34:434 [31merror[39m: [31mError: Vous ne pouvez commander que dans un seul restaurant à la fois. Videz votre panier pour commander ailleurs.[39m
+2025-10-14 11:07:01:71 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-14 11:10:35:1035 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-14 11:10:35:1035 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-14 11:10:47:1047 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-14 11:10:47:1047 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-14 11:10:52:1052 [31merror[39m: [31mLogin error: Email ou mot de passe incorrect[39m
+2025-10-14 11:10:52:1052 [31merror[39m: [31mError: Email ou mot de passe incorrect[39m
+2025-10-14 11:11:54:1154 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-14 11:16:28:1628 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 11:16:28:1628 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 11:16:28:1628 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 11:17:53:1753 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 11:17:53:1753 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 11:17:53:1753 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 11:17:53:1753 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 11:54:00:540 [32minfo[39m: [32mNew restaurant created: Yes[39m
+2025-10-14 12:20:06:206 [32minfo[39m: [32mNew menu item created: hoho (Mama Africa)[39m
+2025-10-14 12:23:16:2316 [32minfo[39m: [32mNew restaurant created: Chez chiro[39m
+2025-10-14 14:54:24:5424 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 14:54:24:5424 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 14:55:51:5551 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 14:55:51:5551 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 14:55:51:5551 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 14:55:51:5551 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 15:44:44:4444 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:44:44:4444 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:53:15:5315 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:53:15:5315 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:53:23:5323 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:53:23:5323 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:55:11:5511 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 15:55:11:5511 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 15:55:11:5511 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 15:55:12:5512 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 15:55:12:5512 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 15:55:12:5512 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 15:55:12:5512 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 15:55:12:5512 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 15:55:12:5512 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 15:55:30:5530 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 15:55:30:5530 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 15:55:42:5542 [31merror[39m: [31mError: Route non trouvée - /api/admin/vendors/requests[39m
+2025-10-14 15:56:19:5619 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 15:56:19:5619 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 15:56:29:5629 [32minfo[39m: [32m[39m
+[32mSIGTERM received. Starting graceful shutdown...[39m
+2025-10-14 16:01:00:10 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 16:01:00:10 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 16:11:16:1116 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 16:11:16:1116 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 16:11:19:1119 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 16:11:19:1119 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 16:11:37:1137 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 16:11:37:1137 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 16:26:58:2658 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 16:26:58:2658 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:26:58:2658 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:27:37:2737 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:27:37:2737 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:27:37:2737 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:27:48:2748 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:27:48:2748 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m✅ Tracking socket handlers initialized[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m✅ Socket.io initialized successfully[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32mℹ️  Telegram bot disabled (no token configured)[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m🚀 Server running on port 5000 in development mode[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m📡 API URL: http://localhost:5000[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m🌐 Frontend URL: http://localhost:3000[39m
+2025-10-14 16:27:48:2748 [33mwarn[39m: [33mTelegram bot module not loaded (token missing)[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m🔌 Testing database connection...[39m
+2025-10-14 16:27:48:2748 [32minfo[39m: [32m✅ Database connection established successfully (SQLite)[39m
+2025-10-14 16:31:27:3127 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-14 23:05:02:52 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-14 23:05:45:545 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-14 23:05:47:547 [32minfo[39m: [32mUser logged in: admin@alphalivraison.com[39m
+2025-10-14 23:05:57:557 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 23:05:57:557 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 23:05:57:557 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 23:05:57:557 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 23:10:24:1024 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 23:10:24:1024 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-14 23:10:24:1024 [31merror[39m: [31mGet tracking info error: Commande non trouvée[39m
+2025-10-14 23:10:24:1024 [31merror[39m: [31mError: Commande non trouvée[39m
+2025-10-15 11:07:51:751 [32minfo[39m: [32mUser logged out: admin@alphalivraison.com[39m
+2025-10-15 11:48:32:4832 [32minfo[39m: [32m[39m
+[32mSIGTERM received. Starting graceful shutdown...[39m
